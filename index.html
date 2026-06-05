@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookBridge Reader 书桥阅读器</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module">
+      import { DesktopReaderApp } from './core/app.js';
+
+      window.addEventListener('DOMContentLoaded', async () => {
+        const app = new DesktopReaderApp(document.getElementById('app'));
+        await app.start();
+      });
+    </script>
+  </body>
+</html>
